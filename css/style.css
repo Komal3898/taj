@@ -1,0 +1,305 @@
+body{
+  overflow-x: hidden;
+}
+.vdo {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  z-index: 0;
+  opacity: 0.9;
+}
+.navbar {
+  position: relative;
+  z-index: 2;
+  background: rgba(0, 0, 0, 0) !important; 
+}
+
+.nav-link, .navbar-brand {
+  color: white !important;
+  font-weight: 400;
+}
+
+.nav-link:hover {
+  color: #d4af37 !important; 
+}
+.navbar-nav {
+  display: flex;
+  gap: 35px;
+}
+
+.heading::before{
+  content: '';
+  height: 2px;
+  width: 50px;
+  background-color: #444;
+  position:absolute;
+  margin-top: 40px;
+  margin-left: -70px;
+}
+.heading1::before{
+  content: '';
+  height: 2px;
+  width: 50px;
+  background-color: white;
+  position:absolute;
+  margin-top: 40px;
+  margin-left: -70px;
+}
+.head_after::after{
+  content: '';
+  height: 2px;
+  width: 50px;
+  background-color: #444;
+  position:absolute;
+  margin-top: 40px;
+  margin-left: 20px;
+}
+.chhead::before{
+  content: '';
+  height: 1px;
+  width: 20px;
+  background-color: #444;
+  position:absolute;
+  margin-top: 12px;
+  margin-left: -20px;
+}
+
+.chhead a{
+  color: #d4af37;
+}
+.box{
+    height:90px;
+    width: 400px;
+    margin-left: 83px;
+    margin-top: -50px;
+    position:absolute;
+    background-color: white;
+    box-shadow: 0px 5px 10px grey;
+    line-height: 1;
+}
+.box a{
+    color: #d4af37;
+}
+.membox{
+    height:200px;
+    width: 464px;
+    margin-left: 83px;
+    margin-top: -35px;
+    position:absolute;
+    background-color: white;
+    box-shadow: 0px 5px 10px grey;
+    line-height: 1;
+    
+}
+.membox a{
+    color: #d4af37;
+}
+form.d-flex {
+  background: #fff;
+  padding: 6px 10px;
+}
+
+form.d-flex .form-control {
+  border: none;
+  box-shadow: none;
+}
+
+form.d-flex .btn {
+  border: none;
+  background: none;
+  color: #555;
+}
+
+.ofr{
+    height: 700px;
+    width:100%;
+    background: linear-gradient(180deg, rgba(0, 0,0, 0.3), rgba(0, 0, 0, 0.3)), url('../images/o&p.webp');
+    background-size: cover;
+    
+}
+.hotel{
+    height: 500px;
+    width:100%;
+    background: linear-gradient(180deg, rgba(0, 0,0, 0.3), rgba(0, 0, 0, 0.3)), url('../images/tajhotel.jpg');
+    background-size: cover;  
+}
+.desti{
+    height: 700px;
+    width:100%;
+    background: linear-gradient(180deg, rgba(0, 0,0, 0.3), rgba(0, 0, 0, 0.3)), url('../images/destination.webp');
+    background-size: cover;  
+}
+.exp{
+    height: 730px;
+    width:100%;
+    background: linear-gradient(180deg, rgba(0, 0,0, 0.3), rgba(0, 0, 0, 0.3)), url('../images/experience.avif');
+    background-size: cover;
+    
+}
+.sis1{
+    height: 850px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/1.avif');
+    background-position: center;
+    background-size: cover;
+}
+.sis2{
+    height: 850px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/2.avif');
+    background-position: center;
+    background-size: cover;
+}
+.sis3{
+    height: 850px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/3.avif');
+    background-position: center;
+    background-size: cover;
+}
+.sis4{
+    height: 850px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/4.avif');
+    background-position: center;
+    background-size: cover;
+}
+.sis5{
+    height: 850px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/5.avif');
+    background-position: center;
+    background-size: cover;
+}
+.sis7{
+    height: 850px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/7.avif');
+    background-position: center;
+    background-size: cover;
+}
+swiper-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+.box1{
+    height:90px;
+    width: 400px;
+    margin-left: 83px;
+    bottom: 0;
+    position:absolute;
+    background-color: white;
+    box-shadow: 0px 5px 10px grey;
+    line-height: 1;
+    text-align: left;
+    /* border: 1px solid; */
+   
+}
+.box1 a{
+    color: #d4af37;
+}
+.event{
+    height:70px;
+    width: 250px;
+    margin-left: 106px;
+    margin-top: -50px;
+    position:absolute;
+    background-color: white;
+    box-shadow: 0px 5px 10px grey;
+    line-height: 1;
+}
+.fl ul{
+  list-style-type:none;
+}
+.fl ul li a{
+  text-decoration: none;
+  color: white;
+}
+#links-footer p a{
+    text-decoration: none;
+    color: white;
+  }
+  .ofs1{
+    height: 650px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/neupass\'.webp');
+    background-position: center;
+    background-size: cover;
+}
+.ofs2{
+    height: 650px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/epicure.avif');
+    background-position: center;
+    background-size: cover;
+}
+.ofs3{
+    height: 650px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/7.avif');
+    background-position: center;
+    background-size: cover;
+}
+.ofs4{
+    height: 650px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/jwelcir.avif');
+    background-position: center;
+    background-size: cover;
+}
+.ofs5{
+    height: 650px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/tajexp.avif');
+    background-position: center;
+    background-size: cover;
+}
+.ofs6{
+    height: 650px;
+    width:100%;
+    background: linear-gradient(90deg, rgba(0, 0, 3, 0.6), rgba(0, 0, 0, 0.6)), url('../images/gifth.avif');
+    background-position: center;
+    background-size: cover;
+}
+.size{
+  height: 300px;
+  width: 900px;
+  margin-top:150px;
+  background-color: white;
+  color: black;
+  
+}
+.size a{
+  color: #d4af37;
+}
+.btn-arrow{
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+}
